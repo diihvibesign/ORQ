@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orq-orchestrator"
+version = "0.2.0"
+description = "Local project audits and context packages for governed AI-assisted development"
+readme = "README.md"
+license = {file = "LICENSE"}
+keywords = ["orchestration", "cli", "obsidian", "context"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Topic :: Software Development",
+]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+orq = "orq.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
